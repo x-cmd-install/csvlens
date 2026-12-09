@@ -1,10 +1,13 @@
-- repo: homebrew
+- repo: crux_38
+  subrepo: contrib
   srcname: csvlens
   visiblename: csvlens
-  version: HEAD
+  version: 0.15.1
   origversion: null
-  status: rolling
-  summary: Command-line csv viewer
+  status: newest
+  summary: Command line csv viewer
+  maintainers:
+    - tbier@posteo.de
 - repo: altsisyphus
   srcname: csvlens
   binnames:
@@ -49,16 +52,6 @@
   summary: Command line csv viewer
   maintainers:
     - tbier@posteo.de
-- repo: crux_38
-  subrepo: contrib
-  srcname: csvlens
-  visiblename: csvlens
-  version: 0.15.1
-  origversion: null
-  status: newest
-  summary: Command line csv viewer
-  maintainers:
-    - tbier@posteo.de
 - repo: freebsd
   srcname: textproc/csvlens
   binname: csvlens
@@ -71,13 +64,6 @@
     - tagattie@freebsd.org
   categories:
     - textproc
-- repo: homebrew
-  srcname: csvlens
-  visiblename: csvlens
-  version: 0.15.1
-  origversion: null
-  status: newest
-  summary: Command-line csv viewer
 - repo: macports
   srcname: textproc/csvlens
   binname: csvlens
@@ -180,6 +166,17 @@
     - nixpkgs@natsukium.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: csvlens
+  visiblename: csvlens
+  version: 0.13.0
+  origversion: null
+  status: outdated
+  summary: Command line csv viewer
+  maintainers:
+    - nixpkgs@natsukium.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: csvlens
   visiblename: csvlens
@@ -203,17 +200,6 @@
     - openbsd-ports@schlecht.dev
   categories:
     - textproc
-- repo: parabola
-  subrepo: extra
-  srcname: csvlens
-  binname: csvlens
-  visiblename: csvlens
-  version: 0.15.1
-  origversion: 0.15.1-2
-  status: newest
-  summary: Command line csv viewer
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: textproc/csvlens
   binname: csvlens
@@ -269,3 +255,17 @@
     - boxjake.romero@protonmail.com
   categories:
     - office
+- repo: homebrew
+  srcname: csvlens
+  visiblename: csvlens
+  version: 0.15.1
+  origversion: null
+  status: newest
+  summary: Command-line csv viewer
+- repo: homebrew
+  srcname: csvlens
+  visiblename: csvlens
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Command-line csv viewer
