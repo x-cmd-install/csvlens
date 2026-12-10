@@ -14,11 +14,11 @@ x install csvlens
 
 ## Code insight
 
-Total: **8,634** lines of code across **32** files in the top 5 languages.
+Total: **8,630** lines of code across **32** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,394 | 285 | 962 | 24 |
+| Rust | 8,390 | 285 | 962 | 24 |
 | Sh | 163 | 15 | 29 | 2 |
 | Toml | 77 | 8 | 12 | 2 |
 | Markdown | 0 | 274 | 124 | 2 |
@@ -32,27 +32,27 @@ Total: **8,634** lines of code across **32** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.1` (2026-01-08)
-- **Last commit**: 2026-07-04
+- **Last commit**: 2026-12-09
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 4,056 · **Forks**: 75 · **Open issues**: 132 · **Contributors**: 22
+- **Stars**: 4,057 · **Forks**: 76 · **Open issues**: 132 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 62 · **Open PRs**: 12 · **Closed issues**: 82 · **Open issues**: 50 · **Commits**: 467
+- **Releases**: 18 · **Merged PRs**: 63 · **Open PRs**: 12 · **Closed issues**: 82 · **Open issues**: 50 · **Commits**: 468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 2 | 1 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 3 | 3 | 0 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 5 | 3 | 2 | 1 |
-| 360d | 2025-12-14 | 2 | 8 | 8 | 8 | 7 | 20 |
-| last720d | 2024-12-19 | 5 | 28 | 10 | 30 | 26 | 115 |
+| 30d | 2026-11-10 | 0 | 0 | 2 | 0 | 0 | 1 |
+| last60d | 2026-10-11 | 0 | 1 | 2 | 1 | 0 | 1 |
+| 90d | 2026-09-11 | 0 | 1 | 3 | 3 | 0 | 1 |
+| last180d | 2026-06-13 | 0 | 1 | 5 | 3 | 2 | 2 |
+| 360d | 2025-12-15 | 2 | 9 | 8 | 8 | 7 | 21 |
+| last720d | 2024-12-20 | 5 | 29 | 10 | 30 | 26 | 116 |
 
 ## Release assets
 
@@ -84,7 +84,7 @@ Reported by **25** distros on [repology.org](https://repology.org/project/csvlen
 | Distro | Version | Status |
 |--------|---------|--------|
 | Arch | `0.15.1` | ✅ latest |
-| Homebrew | `0.15.1` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Nix unstable | `0.13.0` | ⚠️ outdated |
 
 ## Improve this data
@@ -96,4 +96,4 @@ Install metadata for csvlens lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:01:23Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:57:58Z._
