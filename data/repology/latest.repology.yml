@@ -1,13 +1,10 @@
-- repo: crux_38
-  subrepo: contrib
+- repo: homebrew
   srcname: csvlens
   visiblename: csvlens
-  version: 0.15.1
+  version: HEAD
   origversion: null
-  status: newest
-  summary: Command line csv viewer
-  maintainers:
-    - tbier@posteo.de
+  status: rolling
+  summary: Command-line csv viewer
 - repo: altsisyphus
   srcname: csvlens
   binnames:
@@ -52,6 +49,16 @@
   summary: Command line csv viewer
   maintainers:
     - tbier@posteo.de
+- repo: crux_38
+  subrepo: contrib
+  srcname: csvlens
+  visiblename: csvlens
+  version: 0.15.1
+  origversion: null
+  status: newest
+  summary: Command line csv viewer
+  maintainers:
+    - tbier@posteo.de
 - repo: freebsd
   srcname: textproc/csvlens
   binname: csvlens
@@ -64,6 +71,13 @@
     - tagattie@freebsd.org
   categories:
     - textproc
+- repo: homebrew
+  srcname: csvlens
+  visiblename: csvlens
+  version: 0.15.1
+  origversion: null
+  status: newest
+  summary: Command-line csv viewer
 - repo: macports
   srcname: textproc/csvlens
   binname: csvlens
@@ -193,11 +207,11 @@
   binname: csvlens
   visiblename: textproc/csvlens
   version: 0.15.1
-  origversion: null
+  origversion: 0.15.1p0
   status: newest
   summary: command line csv viewer
   maintainers:
-    - openbsd-ports@schlecht.dev
+    - volker@openbsd.org
   categories:
     - textproc
 - repo: pkgsrc_2026_2
@@ -255,17 +269,3 @@
     - boxjake.romero@protonmail.com
   categories:
     - office
-- repo: homebrew
-  srcname: csvlens
-  visiblename: csvlens
-  version: 0.15.1
-  origversion: null
-  status: newest
-  summary: Command-line csv viewer
-- repo: homebrew
-  srcname: csvlens
-  visiblename: csvlens
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line csv viewer
