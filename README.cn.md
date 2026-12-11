@@ -14,13 +14,13 @@ x install csvlens
 
 ## 代码洞察
 
-合计: **8,630** 行代码（覆盖前 5 种语言、共 **32** 个文件）。
+合计: **8,689** 行代码（覆盖前 5 种语言、共 **32** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 8,390 | 285 | 962 | 24 |
+| Rust | 8,448 | 289 | 967 | 24 |
 | Sh | 163 | 15 | 29 | 2 |
-| Toml | 77 | 8 | 12 | 2 |
+| Toml | 78 | 8 | 12 | 2 |
 | Markdown | 0 | 274 | 124 | 2 |
 | Text | 0 | 131 | 37 | 2 |
 
@@ -32,27 +32,27 @@ x install csvlens
 ## 发布
 
 - **最新版本**: `v0.15.1` (2026-01-08)
-- **最近提交**: 2026-12-09
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 4,057 · **Fork**: 76 · **开放 issue**: 132 · **贡献者**: 22
+- **Star**: 4,059 · **Fork**: 76 · **开放 issue**: 132 · **贡献者**: 23
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 63 · **开放 PR**: 12 · **已关闭 issue**: 82 · **开放 issue**: 50 · **提交数**: 468
+- **发布数**: 18 · **已合并 PR**: 64 · **开放 PR**: 11 · **已关闭 issue**: 82 · **开放 issue**: 50 · **提交数**: 469
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 2 | 0 | 0 | 1 |
-| last60d | 2026-10-11 | 0 | 1 | 2 | 1 | 0 | 1 |
-| 90d | 2026-09-11 | 0 | 1 | 3 | 3 | 0 | 1 |
-| last180d | 2026-06-13 | 0 | 1 | 5 | 3 | 2 | 2 |
-| 360d | 2025-12-15 | 2 | 9 | 8 | 8 | 7 | 21 |
-| last720d | 2024-12-20 | 5 | 29 | 10 | 30 | 26 | 116 |
+| 30d | 2026-11-11 | 0 | 0 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-12 | 0 | 1 | 2 | 1 | 0 | 2 |
+| 90d | 2026-09-12 | 0 | 2 | 2 | 3 | 0 | 2 |
+| last180d | 2026-06-14 | 0 | 2 | 4 | 3 | 2 | 3 |
+| 360d | 2025-12-16 | 2 | 10 | 7 | 8 | 7 | 22 |
+| last720d | 2024-12-21 | 5 | 30 | 9 | 30 | 26 | 117 |
 
 ## Release 资产
 
@@ -77,16 +77,6 @@ x install csvlens
 | [source.tar.gz](https://github.com/YS-L/csvlens/releases/download/v0.15.1/source.tar.gz) | 12.5 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/YS-L/csvlens/releases/download/v0.15.1/source.tar.gz.sha256) | 81 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/csvlens) 上共有 **25** 个发行版报告此项目。**16** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.15.1` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.13.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 csvlens 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `csvlens` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +86,4 @@ csvlens 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:57:59Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T16:56:57Z._
