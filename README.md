@@ -14,13 +14,13 @@ x install csvlens
 
 ## Code insight
 
-Total: **8,689** lines of code across **32** files in the top 5 languages.
+Total: **8,791** lines of code across **32** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,448 | 289 | 967 | 24 |
+| Rust | 8,549 | 296 | 981 | 24 |
 | Sh | 163 | 15 | 29 | 2 |
-| Toml | 78 | 8 | 12 | 2 |
+| Toml | 79 | 8 | 12 | 2 |
 | Markdown | 0 | 274 | 124 | 2 |
 | Text | 0 | 131 | 37 | 2 |
 
@@ -32,27 +32,27 @@ Total: **8,689** lines of code across **32** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.1` (2026-01-08)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 4,059 · **Forks**: 76 · **Open issues**: 132 · **Contributors**: 23
+- **Stars**: 4,060 · **Forks**: 76 · **Open issues**: 132 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 64 · **Open PRs**: 11 · **Closed issues**: 82 · **Open issues**: 50 · **Commits**: 469
+- **Releases**: 18 · **Merged PRs**: 64 · **Open PRs**: 11 · **Closed issues**: 82 · **Open issues**: 50 · **Commits**: 472
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-12 | 0 | 1 | 2 | 1 | 0 | 2 |
-| 90d | 2026-09-12 | 0 | 2 | 2 | 3 | 0 | 2 |
-| last180d | 2026-06-14 | 0 | 2 | 4 | 3 | 2 | 3 |
-| 360d | 2025-12-16 | 2 | 10 | 7 | 8 | 7 | 22 |
-| last720d | 2024-12-21 | 5 | 30 | 9 | 30 | 26 | 117 |
+| 30d | 2026-11-12 | 0 | 0 | 2 | 0 | 0 | 5 |
+| last60d | 2026-10-13 | 0 | 1 | 2 | 1 | 0 | 5 |
+| 90d | 2026-09-13 | 0 | 2 | 2 | 3 | 0 | 5 |
+| last180d | 2026-06-15 | 0 | 2 | 4 | 3 | 2 | 6 |
+| 360d | 2025-12-17 | 2 | 10 | 7 | 8 | 7 | 25 |
+| last720d | 2024-12-22 | 5 | 30 | 9 | 30 | 26 | 120 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for csvlens lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:56:57Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:37:16Z._
