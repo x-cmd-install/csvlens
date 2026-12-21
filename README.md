@@ -37,7 +37,7 @@ Total: **8,852** lines of code across **32** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,065 · **Forks**: 76 · **Open issues**: 132 · **Contributors**: 23
+- **Stars**: 4,066 · **Forks**: 76 · **Open issues**: 132 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **8,852** lines of code across **32** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 2 | 0 | 0 | 9 |
-| last60d | 2026-10-21 | 0 | 1 | 2 | 1 | 0 | 9 |
-| 90d | 2026-09-21 | 0 | 2 | 2 | 2 | 0 | 9 |
-| last180d | 2026-06-23 | 0 | 2 | 4 | 3 | 2 | 10 |
-| 360d | 2025-12-25 | 1 | 8 | 6 | 8 | 7 | 26 |
-| last720d | 2024-12-30 | 5 | 30 | 7 | 29 | 26 | 124 |
+| 30d | 2026-11-21 | 0 | 0 | 2 | 0 | 0 | 9 |
+| last60d | 2026-10-22 | 0 | 1 | 2 | 1 | 0 | 9 |
+| 90d | 2026-09-22 | 0 | 2 | 2 | 2 | 0 | 9 |
+| last180d | 2026-06-24 | 0 | 2 | 4 | 3 | 2 | 10 |
+| 360d | 2025-12-26 | 1 | 8 | 6 | 8 | 7 | 22 |
+| last720d | 2024-12-31 | 5 | 30 | 7 | 29 | 26 | 124 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for csvlens lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:43:46Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:37:43Z._
